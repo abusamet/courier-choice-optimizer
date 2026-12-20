@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "courier-choice-optimizer"
+version = "0.1.0"
+description = "Pick the courier that costs least per successful delivery, not per parcel. Offline batch allocation for Bangladesh F-commerce sellers."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["courier", "f-commerce", "bangladesh", "cod", "logistics", "optimization"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/abusamet/courier-choice-optimizer"
+Repository = "https://github.com/abusamet/courier-choice-optimizer"
+
+[project.scripts]
+courier-choice-optimizer = "courier_choice_optimizer.cli:main"
+
+[tool.setuptools]
+packages = ["courier_choice_optimizer"]

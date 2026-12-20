@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+dist/
+build/
+*.egg-info/
+# Private seller data: never commit real rate cards or orders
+rates.json
+orders.csv
+allocation-*.json
