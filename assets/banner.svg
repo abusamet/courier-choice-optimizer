@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Courier Choice Optimizer banner">
+  <rect width="1200" height="320" fill="#0B1F3A"/>
+  <rect x="0" y="300" width="1200" height="4" fill="#C9A227"/>
+  <circle cx="1050" cy="70" r="120" fill="none" stroke="#C9A227" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1050" cy="70" r="80" fill="none" stroke="#C9A227" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="70" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Courier Choice Optimizer</text>
+  <text x="72" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#C9A227">Pick the courier that costs least per successful delivery — not per parcel.</text>
+  <text x="72" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#B8C4D6">Offline batch allocation for Bangladesh F-commerce sellers · EN / বাংলা</text>
+</svg>
