@@ -1,0 +1,11 @@
+order_id,zone,weight_kg,cod_amount,priority
+ORD-001,inside_dhaka,0.4,1200,normal
+ORD-002,inside_dhaka,1.6,2500,high
+ORD-003,outside_dhaka,0.8,900,normal
+ORD-004,outside_dhaka,2.3,4500,normal
+ORD-005,inside_dhaka,3.0,6000,normal
+ORD-006,outside_dhaka,0.5,0,normal
+ORD-007,inside_dhaka,0.9,750,normal
+ORD-008,outside_dhaka,1.2,1800,high
+ORD-009,inside_dhaka,2.0,3200,normal
+ORD-010,outside_dhaka,4.0,8000,normal
